@@ -6,42 +6,55 @@
 <title>La Fabri’K Conseils | Immobilier neuf, AMO et financement</title>
 <meta name="claude:search" content="Page de présentation de La Fabri’K Conseils : immobilier neuf, assistance à maîtrise d’ouvrage et optimisation bancaire. On y découvre les services et les coordonnées.">
 <meta name="description" content="Accompagnement clé en main pour votre projet immobilier neuf, assistance à maîtrise d’ouvrage et optimisation bancaire.">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Nunito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--rose:#d4967f;--fonce:#9c5b45;--beige:#e6e3dc;--encre:#2b2825;--creme:#faf7f4}
+:root{--rose:#d4967f;--fonce:#96553f;--sable:#f3ede6;--encre:#2f2a27;--creme:#fbf8f5}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Nunito,system-ui,sans-serif;color:var(--encre);background:#fff;line-height:1.65;font-size:17px}
-h1,h2,h3{font-family:Manrope,system-ui,sans-serif;line-height:1.2}
-.w{max-width:1040px;margin:auto;padding:0 22px}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--encre);background:var(--creme);line-height:1.75;font-size:17px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.2}
+.w{max-width:980px;margin:auto;padding:0 26px}
+header{background:#fff}
 header .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
-header img{width:130px;display:block}
-nav{display:flex;gap:26px;align-items:center}
+header img{width:125px;display:block}
+nav{display:flex;gap:28px;align-items:center}
 nav a{color:inherit;text-decoration:none}
-.btn{display:inline-block;background:var(--rose);color:#fff!important;text-decoration:none;border-radius:99px;padding:13px 28px;font-weight:700}
-.clair{background:transparent;border:2px solid #fff;padding:11px 26px}
-.hero{background:linear-gradient(135deg,#3d3631,#6e6259);color:#fff;padding:76px 0}
-.hero h1{font-size:clamp(2rem,6vw,3.5rem);max-width:17ch}
-.hero p{max-width:54ch;margin:24px 0 32px}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-section{padding:70px 0}
-.titre{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:12px}
-.services{background:var(--beige)}
-.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:32px}
-.carte{background:#fff;border-radius:22px;padding:30px}
-.carte h3{color:var(--fonce);font-size:1.45rem;font-weight:500;margin-bottom:14px}
-.carte h4{margin:22px 0 6px;border-bottom:2px solid var(--rose);display:inline-block}
-ul{list-style:none}
-li{padding:12px 0;border-bottom:1px solid #d8d3cb}
-li:last-child{border:0}
-.contact{background:var(--creme);text-align:center}
-.contact p.intro{font-style:italic;font-weight:700;max-width:52ch;margin:auto}
-.coord{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin:34px 0}
-.coord div{background:var(--beige);border-radius:14px;padding:22px;overflow-wrap:anywhere}
-.coord strong{display:block}
-.coord a{color:var(--fonce)}
-footer{text-align:center;padding:26px;font-size:.9rem;color:#6b655f}
-@media(max-width:640px){nav a:not(.btn){display:none}header img{width:105px}nav .btn{padding:10px 18px}section,.hero{padding:52px 0}}
+.btn{display:inline-block;background:var(--fonce);color:#fff!important;text-decoration:none;border-radius:99px;padding:13px 30px;font-weight:700}
+.clair{background:transparent;color:var(--fonce)!important;box-shadow:inset 0 0 0 1.5px var(--rose)}
+.hero{background:radial-gradient(circle at 85% 15%,#f3d9cd 0,transparent 45%),radial-gradient(circle at 5% 95%,#e9e1d5 0,transparent 50%),#fbf6f2;text-align:center;padding:92px 0 120px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);max-width:17ch;margin:auto}
+.hero p{max-width:56ch;margin:28px auto 36px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+section{padding:76px 0}
+.titre{font-size:clamp(1.8rem,4.5vw,2.6rem);text-align:center;color:var(--fonce)}
+.titre::after{content:"";display:block;width:54px;height:2px;background:var(--rose);margin:18px auto 30px}
+.intro{text-align:center;max-width:56ch;margin:auto}
+#apropos{background:#fff;border-radius:50% 50% 0 0/70px 70px 0 0;margin-top:-56px;position:relative;text-align:center}
+#apropos .w{max-width:720px}
+.signature{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.5rem;color:var(--fonce);margin-top:14px}
+#services{background:var(--sable)}
+.presta{display:grid;grid-template-columns:5fr 7fr;gap:18px 54px;padding:52px 0;border-bottom:1px solid #ddd0c5}
+.presta:last-of-type{border:0}
+.presta h3{font-size:1.75rem;color:var(--encre)}
+.num{display:block;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.3rem;color:var(--fonce);margin-bottom:8px}
+.presta h4{font-size:.95rem;color:var(--fonce);margin:22px 0 12px}
+.presta ul{list-style:none;display:flex;flex-wrap:wrap;gap:9px}
+.presta li{background:#fff;border-radius:99px;padding:6px 17px;font-size:.93rem}
+.atouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:44px;text-align:center;margin-top:12px}
+.rond{width:84px;height:84px;border-radius:50%;background:#f6e4dc;display:grid;place-items:center;margin:0 auto 20px}
+.rond svg{width:38px;height:38px;fill:none;stroke:var(--fonce);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.atouts h3{font-size:1.3rem;margin-bottom:10px}
+.contact{background:#fff;text-align:center}
+.coord{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 60px;margin:40px 0}
+.coord div{overflow-wrap:anywhere}
+.coord strong{display:block;font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:1.2rem;color:var(--fonce)}
+.coord a{color:inherit}
+footer{text-align:center;padding:30px;font-size:.9rem;color:#6b625c}
+@media(max-width:700px){nav a:not(.btn){display:none}header img{width:105px}nav .btn{padding:9px 18px}.hero{padding:58px 0 100px}section{padding:54px 0}.presta{grid-template-columns:1fr;padding:36px 0}}
+.scene,.dessin{display:block;fill:none;stroke:var(--fonce);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.scene{width:100%;max-width:680px;margin:52px auto -28px}
+.dessin{width:165px;margin-top:20px}
+@media(max-width:700px){.dessin{width:130px}.scene{margin-top:36px}}
 </style>
 </head>
 <body>
@@ -50,30 +63,33 @@ footer{text-align:center;padding:26px;font-size:.9rem;color:#6b655f}
 <div class="hero"><div class="w">
 <h1>Donnez vie à vos projets immobiliers, en toute sérénité</h1>
 <p>Avec <strong>La Fabri’K Conseils</strong>, bénéficiez d’un accompagnement <strong>clé en main</strong> pour votre projet immobilier neuf, d’une <strong>assistance personnalisée</strong> en maîtrise d’ouvrage et d’une <strong>optimisation bancaire</strong> sur mesure.</p>
-<div class="actions"><a class="btn" href="#contact">Discutons de votre projet</a><a class="btn clair" href="#services">Découvrir mon expertise</a></div>
+<div class="actions"><a class="btn" href="#contact">Demander un devis</a><a class="btn clair" href="#services">Découvrir mes conseils</a></div>
+<svg class="scene" viewBox="0 0 640 230" aria-hidden="true">
+<circle cx="500" cy="60" r="34" fill="#f2d8cc" stroke="none"/>
+<path d="M10 212H630"/>
+<path fill="#fff" d="M150 212V118l70-52 70 52v94"/><path d="M136 128l84-63 84 63"/><path fill="#f2d8cc" d="M202 212v-48a18 18 0 0 1 36 0v48"/><path d="M168 138h24v24h-24zM248 138h24v24h-24zM208 102h24v18h-24z"/>
+<path fill="#fff" d="M290 212V96h112v116"/><path d="M282 96h128M312 118h22v24h-22zM358 118h22v24h-22zM312 166h22v24h-22zM358 166h22v24h-22z"/>
+<path fill="#fff" d="M402 212v-62l48-36 48 36v62"/><path d="M392 156l58-44 58 44"/><path fill="#f2d8cc" d="M436 212v-34h28v34"/>
+<path d="M90 212v-46M548 212v-40"/><circle cx="90" cy="142" r="28" fill="#fff"/><ellipse cx="548" cy="148" rx="20" ry="30" fill="#fff"/><path d="M90 186l-12-12M90 172l11-11M548 190l9-10"/>
+<path d="M70 62c10-10 20-10 26 0 6-10 16-10 26 0M560 92c6-7 13-7 17 0 4-7 11-7 17 0"/></svg>
 </div></div>
-<section id="apropos"><div class="w" style="max-width:780px">
+<section id="apropos"><div class="w">
 <h2 class="titre">Qui suis-je ?</h2>
 <p>Je m’appelle <strong>Catarina Trinta</strong> et j’ai fondé <strong>La Fabri’K Conseils</strong> avec une conviction : chaque projet immobilier mérite un accompagnement sur-mesure, humain et sincère.</p><br>
 <p>Mon rôle est de vous guider, de vous conseiller et de sécuriser chaque étape pour transformer vos idées en réalité.</p><br>
 <p>Je travaille avec le cœur, toujours dans l’intérêt de mes clients. C’est d’ailleurs grâce au <strong>bouche-à-oreille et aux recommandations</strong> que La Fabri’K Conseils grandit : la satisfaction de ceux que j’accompagne est ma meilleure carte de visite.</p><br>
 <p>En choisissant de me confier votre projet, vous avancez avec <strong>une personne de confiance à vos côtés</strong>, disponible et engagée, pour que votre parcours immobilier soit une expérience simple, fluide et sereine.</p><br>
-<p style="color:var(--fonce);font-size:1.3rem;font-style:italic;text-align:center">Votre projet immobilier, entre de bonnes mains</p>
+<p class="signature">Votre projet immobilier, entre de bonnes mains</p>
 </div></section>
 <section class="services" id="services"><div class="w">
-<h2 class="titre">Mon savoir-faire</h2>
-<div class="grille">
-<article class="carte"><h3>Immobilier neuf</h3><p>Un accompagnement clé en main pour votre projet immobilier neuf, avec une assistance personnalisée.</p></article>
-<article class="carte"><h3>Assistance à Maître d’Ouvrage (AMO)</h3><p>Un projet immobilier comporte toujours son lot de contraintes techniques, administratives et financières. L’Assistance à Maître d’Ouvrage vous permet de rester décisionnaire, tout en déléguant le suivi et la coordination à un professionnel de confiance.</p><h4>Mon accompagnement comprend :</h4><ul><li>Un pilotage de projet sans stress</li><li>Analyse et contrôle</li><li>Anticipation et solutions</li></ul></article>
-<article class="carte"><h3>Optimisation bancaire &amp; financière</h3><p>Un projet immobilier ne s’arrête pas au choix du bien : il doit aussi être financé intelligemment. Trop souvent, les clients acceptent des conditions standards sans savoir qu’ils peuvent économiser ou investir mieux.</p><h4>Mon expertise vous permet de :</h4><ul><li>Réduire vos coûts</li><li>Préparer votre avenir</li><li>Optimiser votre fiscalité</li></ul></article>
-</div></div></section>
-<section class="services"><div class="w">
-<h2 class="titre">Pourquoi choisir La Fabri’K Conseils ?</h2>
-<div class="grille">
-<article class="carte"><h3>Un accompagnement humain</h3><p>Je travaille avec le cœur, toujours dans votre intérêt.</p></article>
-<article class="carte"><h3>Une relation de confiance</h3><p>Mon activité se développe grâce au bouche-à-oreille et aux recommandations de mes clients satisfaits.</p></article>
-<article class="carte"><h3>Un réseau fiable</h3><p>Je sélectionne avec soin mes partenaires (promoteurs, constructeurs, lotisseurs) pour leur sérieux, leur engagement et leur rapport qualité/prix.</p></article>
-</div></div></section>
+<h2 class="titre">Mes prestations de conseil</h2><p class="intro">Chaque projet est différent : mes prestations sont proposées <strong>sur devis</strong>.</p>
+<div>
+<article class="presta"><div><span class="num">01</span><h3>Immobilier neuf</h3><svg class="dessin" viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="40" fill="#f2d8cc" stroke="none"/><path fill="#fff" d="M28 90V52l32-24 32 24v38z"/><path d="M20 58l40-30 40 30M52 90V68h16v22M12 90h96"/></svg></div><div><p>Un accompagnement clé en main pour votre projet immobilier neuf, avec une assistance personnalisée.</p></div></article>
+<article class="presta"><div><span class="num">02</span><h3>Assistance à Maître d’Ouvrage (AMO)</h3><svg class="dessin" viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="40" fill="#f2d8cc" stroke="none"/><path fill="#fff" d="M24 28h62v60H24z"/><path d="M34 76V54l18-14 18 14v22zM34 38h10M76 34v10"/><path fill="#fff" d="M80 86l22-48 8 4-22 48-9 6z"/></svg></div><div><p>Un projet immobilier comporte toujours son lot de contraintes techniques, administratives et financières. L’Assistance à Maître d’Ouvrage vous permet de rester décisionnaire, tout en déléguant le suivi et la coordination à un professionnel de confiance.</p><h4>Mon accompagnement comprend :</h4><ul><li>Un pilotage de projet sans stress</li><li>Analyse et contrôle</li><li>Anticipation et solutions</li></ul></div></article>
+<article class="presta"><div><span class="num">03</span><h3>Optimisation bancaire &amp; financière</h3><svg class="dessin" viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="40" fill="#f2d8cc" stroke="none"/><g fill="#fff"><path d="M22 74v12c0 4 9 7 20 7s20-3 20-7V74"/><ellipse cx="42" cy="74" rx="20" ry="7"/><path d="M58 52v34c0 4 9 7 20 7s20-3 20-7V52"/><ellipse cx="78" cy="52" rx="20" ry="7"/></g><path d="M58 64c0 4 9 7 20 7s20-3 20-7M58 76c0 4 9 7 20 7s20-3 20-7M24 46l18-18 12 10 22-24M62 14h14v14"/></svg></div><div><p>Un projet immobilier ne s’arrête pas au choix du bien : il doit aussi être financé intelligemment. Trop souvent, les clients acceptent des conditions standards sans savoir qu’ils peuvent économiser ou investir mieux.</p><h4>Mes conseils vous permettent de :</h4><ul><li>Réduire vos coûts</li><li>Préparer votre avenir</li><li>Optimiser votre fiscalité</li></ul></div></article>
+<article class="presta"><div><span class="num">04</span><h3>Assurances &amp; garanties de la vie</h3><svg class="dessin" viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="50" r="40" fill="#f2d8cc" stroke="none"/><path fill="#fff" d="M16 48C20 24 38 12 60 12s40 12 44 36c-8-7-20-7-29 0-9-7-21-7-30 0-9-7-21-7-29 0z"/><path d="M60 12V7M60 46v10"/><g fill="#fff"><circle cx="46" cy="66" r="7"/><circle cx="74" cy="66" r="7"/><circle cx="60" cy="76" r="5"/><path d="M34 94c0-22 24-22 24 0M62 94c0-22 24-22 24 0"/></g></svg></div><div><p>Des conseils pour vous protéger face aux risques de la vie et de santé.</p><h4>Mes conseils portent sur :</h4><ul><li>Assurance emprunteur</li><li>Mutuelle santé</li><li>Prévoyance</li><li>Protection juridique</li><li>Responsabilité civile professionnelle (RC pro)</li><li>Et d’autres supports selon vos besoins</li></ul></div></article>
+</div><p style="text-align:center;margin-top:34px"><a class="btn" href="#contact">Demander un devis</a></p></div></section>
+<section><div class="w"><h2 class="titre">Pourquoi choisir La Fabri’K Conseils ?</h2><div class="atouts"><div><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.3 12 20 12 20z"/></svg></div><h3>Un accompagnement humain</h3><p>Je travaille avec le cœur, toujours dans votre intérêt.</p></div><div><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 7.7-8 9-4.500-1.3-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.500 4.500-5"/></svg></div><h3>Une relation de confiance</h3><p>Mon activité se développe grâce au bouche-à-oreille et aux recommandations de mes clients satisfaits.</p></div><div><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.500"/><circle cx="5" cy="18" r="2.500"/><circle cx="19" cy="18" r="2.500"/><path d="M11 7.500L6 16M13 7.500l5 8.500M7.500 18h9"/></svg></div><h3>Un réseau fiable</h3><p>Je sélectionne avec soin mes partenaires (promoteurs, constructeurs, lotisseurs) pour leur sérieux, leur engagement et leur rapport qualité/prix.</p></div></div></div></section>
 <section class="contact" id="contact"><div class="w">
 <h2 class="titre">Contact</h2>
 <p class="intro">Discutons de votre projet en toute simplicité : choisissez la façon qui vous convient le mieux</p>
